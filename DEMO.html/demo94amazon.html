@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #outer {
+            width: 1200px;
+            min-height: 500px;
+            background: linear-gradient(to bottom, #d6c1e0, #E3E6E6);
+            margin: 0px auto;
+        }
+
+        #header {
+            width: 1200px;
+            height: 80px;
+            background-color: #131921;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        #head-1 {
+            width: 50px;
+            height: 50px;
+            float: left;
+            box-sizing: border-box;
+
+        }
+
+        #head-2 {
+            width: 100px;
+            height: 60px;
+            float: left;
+            text-align: center;
+            box-sizing: border-box;
+
+        }
+
+        #head-3 {
+            width: 550px;
+            height: 40px;
+            float: left;
+            margin: 10px 0px;
+            border-radius: 5px;
+            box-sizing: border-box;
+
+        }
+
+        .s1 {
+            width: 50px;
+            height: 40px;
+            float: left;
+            box-sizing: border-box;
+        }
+
+        .s2 {
+            width: 450px;
+            height: 40px;
+            float: left;
+            box-sizing: border-box;
+        }
+
+        .s3 {
+            width: 50px;
+            height: 40px;
+            float: left;
+            background-color: #FEBD69;
+            border-radius: 0px 5px 5px 0px;
+            box-sizing: border-box;
+        }
+
+        #head-3 select {
+            border: none;
+            width: 60px;
+            height: 40px;
+            border-radius: 5px 0px 0px 5px;
+            background-color: #E6E6E6;
+        }
+
+        input {
+            width: 450px;
+            height: 40px;
+            border: none;
+            padding: 0px 10px;
+            box-sizing: border-box;
+        }
+
+        #head-4 {
+            width: 50px;
+            height: 60px;
+            float: left;
+            color: white;
+            box-sizing: border-box;
+        }
+
+        #head-4 select {
+            border: none;
+            width: 50px;
+            height: 60px;
+            font-weight: bold;
+            background-color: #131921;
+            color: white;
+            font-size: 20px;
+        }
+
+        #head-5,
+        #head-6 {
+            width: 150px;
+            height: 60px;
+            float: left;
+            text-align: center;
+            color: white;
+            box-sizing: border-box;
+
+        }
+
+        #head-5 select {
+            width: 150px;
+            height: 30px;
+            font-weight: bold;
+            color: white;
+            font-size: 18px;
+            background-color: #131921;
+        }
+
+        #head-7 {
+            width: 70px;
+            height: 60px;
+            float: left;
+            padding-left: 10px;
+            box-sizing: border-box;
+        }
+
+        #menubar {
+            width: 1200px;
+            height: 50px;
+            background-color: #232F3E;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        #menul {
+            width: 70px;
+            height: 30px;
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            box-sizing: border-box;
+        }
+
+        #menul:hover {
+            border: 1px solid lightslategrey;
+        }
+
+        #menur {
+            width: 1110px;
+            height: 30px;
+            float: left;
+        }
+
+        #menur ul {
+            list-style: none;
+        }
+
+        #menur ul li {
+            width: 120px;
+            height: 30px;
+            display: inline-block;
+            text-align: left;
+            color: white;
+            transform: translateY(-16px);
+            line-height: 30px;
+            font-size: 18px;
+        }
+
+        #menur ul li:hover {
+            border: 1px solid lightslategray;
+        }
+
+        #head-1:hover,
+        #head-2:hover,
+        #head-3:hover,
+        #head-4:hover,
+        #head-5:hover,
+        #head-6:hover,
+        #head-7:hover {
+            border: 1px solid lightslategray;
+        }
+
+        #thumbnail {
+            width: 1200px;
+            height: 300px;
+            position: relative;
+            padding-left: 200px;
+            padding-right: 200px;
+            box-sizing: border-box;
+
+        }
+
+        #thumbnail img {
+            position: absolute;
+            top: 30px;
+            right: 200px;
+        }
+
+        #note {
+            width: 1000px;
+            height: 40px;
+            margin-top: 20px;
+            margin-left: 100px;
+            margin-right: 100px;
+            box-sizing: border-box;
+            text-align: center;
+            line-height: 40px;
+            background-color: #FFFFFF;
+        }
+
+        .box {
+            width: 1200px;
+            min-height: 1000px;
+            padding: 20px;
+            box-sizing: border-box;
+            background: rgba(128, 128, 128, 0.331);
+        }
+
+        .box1 {
+            width: 1160px;
+            height: 400px;
+        }
+
+        .box1-1 {
+            width: 360px;
+            height: 400px;
+            background-color: #FFFFFF;
+            float: left;
+            margin-left: 20px;
+            padding: 30px 30px;
+            box-sizing: border-box;
+        }
+
+        .boxtop {
+            width: 300px;
+            height: 35px;
+            line-height: 35px;
+        }
+
+        .boxmid {
+            width: 300px;
+            height: 267px;
+        }
+
+        .box-mid {
+            width: 150px;
+            height: 130px;
+            float: left;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .box-midt {
+            width: 130px;
+            height: 80px;
+            background-color: #131921;
+        }
+
+        .box-midb {
+            width: 130px;
+            height: 30px;
+
+        }
+
+        .boxbottom {
+            width: 300px;
+            height: 35px;
+            line-height: 35px;
+        }
+
+        a {
+            text-decoration: none;
+            color: rgb(65, 193, 244);
+        }
+
+        .mid1 {
+            width: 300px;
+            height: 167px;
+        }
+
+        .mid2 {
+            width: 300px;
+            height: 100px;
+        }
+
+        .midtop {
+            width: 300px;
+            height: 140px;
+        }
+
+        .midbottom {
+            width: 300px;
+            height: 27px;
+        }
+
+        .midb {
+            width: 100px;
+            height: 100px;
+            float: left;
+        }
+
+        .midbt {
+            width: 95px;
+            height: 80px;
+            background-color: #E6E6E6;
+        }
+
+        .midbb {
+            width: 95px;
+            height: 20px;
+
+        }
+
+        .box2 {
+            width: 1120px;
+            height: 250px;
+            background-color: #FFFFFF;
+            margin: 0px 20px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .box2-top {
+            width: 1100px;
+            height: 30px;
+
+        }
+
+        .box2-bottom {
+            width: 1100px;
+            height: 210px;
+        }
+
+        .box-2 {
+            width: 215px;
+            height: 200px;
+            float: left;
+            margin-left: 5px;
+        }
+        .box3{
+            width: 1120px;
+            height: 200px;
+            background-color: #FFFFFF;
+            margin: 0px 20px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .signin
+        {
+            width: 1080px;
+            height: 160px;
+            border: 1px solid rgb(169, 167, 167);
+            text-align: center;
+            padding: 30px;
+            box-sizing: border-box;
+        }
+        .signin button 
+        {
+            width: 100px;
+            height: 25px;
+            border-radius: 20px;
+            border: none;
+            background-color: #FFD814;    
+        }
+        .box4{
+            width: 1200px;
+            min-height: 500px;
+        }
+        .foot1{
+            width: 1200px;
+            height: 40px;
+            background-color: #37475A;
+            text-align: center;
+            line-height: 40px;
+        }
+        .foot2
+        {
+            width: 1200px;
+            height: 400px;
+            background-color: #232F3E;
+            color: white;
+
+        }
+       table
+       {
+        text-align:left;
+        width: 1200px;
+        height: 300px;
+       }
+       th,td{
+        width: 300px;
+       }
+       .foot2 > img
+       {
+        position: relative;
+        left: 250px;
+       }
+       .foot2 > select
+       {
+        position: relative;
+        left: 280px;
+        bottom: 20px;
+        width: 130px;
+        height: 30px;
+        background-color: #232F3E;
+        color: #FFFFFF;
+        border: 1px solid lightslategray
+       }
+       .foot2 > button
+       {
+        position: relative;
+        left: 290px;
+        bottom: 20px;
+        width: 150px;
+        height: 30px;
+        background-color: #232F3E;
+        border: 1px solid lightslategray;
+        color: #FFFFFF;
+       }
+       hr{
+        border: 1px solid lightslategrey;
+       }
+       .foot3{
+        width: 1200px;
+        height: 400px;
+        background-color: #131A22;
+       }
+       .f3{
+        width: 171px;
+        height: 400px;
+        float: left;
+       }
+       .f{
+        width: 171px;
+        height: 100px;
+        color: #FFFFFF;
+        padding: 10px;
+        box-sizing: border-box;
+       }
+       .foot4
+       {
+        width: 1200px;
+        height: 80px;
+        background-color: #131921;
+        text-align: center;
+        padding: 10px;
+        box-sizing: border-box;
+        color: #FFFFFF;
+       }
+    </style>
+</head>
+
+<body>
+    <div id="outer">
+        <div id="header">
+            <div id="head-1">
+                <img src="amazon.jpg" width="50px">
+            </div>
+            <div id="head-2">
+                <a href="#" style="color: #FFFFFF; text-decoration: none;">
+                    <span>Delivery to</span><br><span style="font-size: 25px;"><b> India</b></span>
+                </a>
+            </div>
+            <div id="head-3">
+                <div class="s1"><select>
+                        <option>All</option>
+                    </select></div>
+                <div class="s2" style="display: inline-block;"><input type="text" placeholder="Search Amazon"></div>
+                <div class="s1" style="display: inline-block; margin-left: -5px;"><img src="amazon.jpg"
+                        width="40px" height="40px"></div>
+            </div>
+            <div id="head-4">
+                <select>
+                    <option>EN</option>
+                </select>
+            </div>
+            <div id="head-5">
+                Hello, sign in <br>
+                <select>
+                    <option style="font-size: 25px;">Account & List</option>
+                </select>
+            </div>
+            <div id="head-6">
+                Returns <br>
+                <b style="font-size: 20px;">& Order</b>
+            </div>
+            <div id="head-7">
+                <img src="cart.image.png" width="50px">
+            </div>
+        </div>
+        <div id="menubar">
+            <div id="menul">
+                <a href="#" style="text-decoration: none; color: white;">
+                    <img src="amazon.jpg" width="30px" height="25px">
+                    <span>All</span>
+                </a>
+            </div>
+            <div id="menur">
+                <ul>
+                    <a href="#">
+                        <li>Fresh</li>
+                    </a>
+                    <a href="#">
+                        <li>MX Player</li>
+                    </a>
+                    <a href="#">
+                        <li>Sell</li>
+                    </a>
+                    <a href="#">
+                        <li>Bestsellers</li>
+                    </a>
+                    <a href="#">
+                        <li>Today's Deals</li>
+                    </a>
+                    <a href="#">
+                        <li>Mobiles</li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+        <div id="thumbnail">
+            <span style="font-size: 50px; font-weight: bold; margin-top: 100px; display: inline-block;">Kitchen
+                essentials </span>
+            <br><b>Under $50</b>
+
+            <img src="kitchen2.jpg">
+        </div>
+        <div id="note">
+            <p>You are amazon.com. You can also shop on Amazon India for millions of products with fast local deliver.
+                <a href="#" style="text-decoration: none; ">Click here to go to amazon.in</a>
+            </p>
+        </div>
+        <div class="box">
+            <div class="box1">
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>Get your game on</b>
+                    </div>
+                    <div class="boxmid">
+                        <img src="speaker.jpg" width="300px" height="267">
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">Shop gaming</a>
+                    </div>
+                </div>
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>Shop Fashion for less</b>
+                    </div>
+                    <div class="boxmid">
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="boy.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                Jeans under $50
+                            </div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="boyjeans.webp" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                Tops under $25
+                            </div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="girldress.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                Dresses under $30
+                            </div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="shoes.webp" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                shoes under $50
+                            </div>
+                        </div>
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">See all deals</a>
+                    </div>
+                </div>
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>Shop for your home essentails</b>
+                    </div>
+                    <div class="boxmid">
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="essential.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                Cleaning Tools
+                            </div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="homedecor.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                Home Storage
+                            </div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="homedecor2.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                Home Decor
+                            </div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="homeproduct.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">
+                                Bedding
+                            </div>
+                        </div>
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">Discovery more in Home</a>
+                    </div>
+                </div>
+            </div>
+            <div class="box1" style="margin-top: 20px;">
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>Refresh your space</b>
+                    </div>
+                    <div class="boxmid">
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="dining.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Dining</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="kitchenappl.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Home</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="homedecor.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Kitchen</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="kitchenspace.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Health and Beauty</div>
+                        </div>
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">See more</a>
+                    </div>
+                </div>
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>Top categories in kitchen appliances</b>
+                    </div>
+                    <div class="boxmid">
+                        <div class="mid1">
+                            <div class="midtop">
+                                <img src="kitchenappl.jpg" width="300px" height="140px">
+                            </div>
+                            <div class="midbottom">Cooker</div>
+                        </div>
+                        <div class="mid2">
+                            <div class="midb">
+                                <div class="midbt">
+                                    <img src="kitchencoffe.jpg" width="95px">
+                                </div>
+                                <div class="midbb">Coffee</div>
+                            </div>
+                            <div class="midb">
+                                <div class="midbt">
+                                    <img src="kitchenspace.jpg" width="95px">
+                                </div>
+                                <div class="midbb">Pots and...</div>
+                            </div>
+                            <div class="midb">
+                                <div class="midbt">
+                                    <img src="kitchen.jpg" width="90px">
+                                </div>
+                                <div class="midbb">
+                                    Kettel
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">Explore products in </a>
+                    </div>
+                </div>
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>New home arrivals under $50</b>
+                    </div>
+                    <div class="boxmid">
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="under50.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Kitchen & Dining</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="under50a.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Home Improvement</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="under50.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Decor</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="under50a.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Bedding & Bath</div>
+                        </div>
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">Shop the latest from Home</a>
+                    </div>
+                </div>
+            </div>
+            <div class="box2" style="margin-top: 20px;">
+                <div class="box2-top">
+                    <b>Best Sellers in Clothing, Shoes & Jewelry</b>
+                </div>
+                <div class="box2-bottom">
+                    <div class="box-2">
+                        <img src="shirt.jpg" width="205px">
+                    </div>
+                    <div class="box-2">
+                        <img src="girldress1.jpg" width="185px">
+                    </div>
+                    <div class="box-2">
+                        <img src="girldress.jpg" width="198px">
+                    </div>
+                    <div class="box-2">
+                        <img src="girldress1.jpg" width="185px">
+                    </div>
+                    <div class="box-2">
+                        <img src="tshirt3.jpg" width="195px">
+                    </div>
+                </div>
+            </div>
+            <div class="box2" style="margin-top: 20px;">
+                <div class="box2-top">
+                    <b>Top picks for India</b>
+                </div>
+                <div class="box2-bottom">
+                    <div class="box-2">
+                        <img src="watch.jpg" width="140px">
+                    </div>
+                    <div class="box-2">
+                        <img src="watch1.jpg" width="160px">
+                    </div>
+                    <div class="box-2">
+                        <img src="bookprodct.jpg" width="160px">
+                    </div>
+                    <div class="box-2">
+                        <img src="tv.jpg" width="160px">
+                    </div>
+                    <div class="box-2">
+                        <img src="kitchenappl.jpg" width="165px" height="180px">
+                    </div>
+                </div>
+            </div>
+            <div class="box1" style="margin-top: 20px;">
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>Gaming merchandise</b>
+                    </div>
+                    <div class="boxmid">
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="tshirt3.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Apparel</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="gamingmerch.j[g.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Hats</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="muggame.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Action figures</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="muggame.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Mugs</div>
+                        </div>
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">See more</a>
+                    </div>
+                </div>
+                <div class="box1" style="margin-top: 20px;">
+                    <div class="box1-1">
+                        <div class="boxtop">
+                            <b>Refresh your space</b>
+                        </div>
+                        <div class="boxmid">
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="kitchencoffe.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">Clothing</div>
+                            </div>
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="homedecor2.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">Trackers</div>
+                            </div>
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="homeproduct.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">Equipment</div>
+                            </div>
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="homedecor.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">Deals</div>
+                            </div>
+                        </div>
+                        <div class="boxbottom">
+                            <a href="#">Discovery mo</a>
+                        </div>
+                    </div>
+                    <div class="box1">
+                        <div class="box1-1">
+                            <div class="boxtop">
+                                <b>Toys for all ages</b>
+                            </div>
+                            <div class="boxmid">
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="toy1.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Ride on's</div>
+                                </div>
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="toy2.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Building & construction</div>
+                                </div>
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="toy3.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Dolls & Dolls Houses</div>
+                                </div>
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="toy4.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Swimming pools</div>
+                                </div>
+                            </div>
+                            <div class="boxbottom">
+                                <a href="#">See all</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="box2" style="margin-top: 20px;">
+                <div class="box2-top">
+                    <b>Best Sellers in Home and Kitchen</b>
+                </div>
+                <div class="box2-bottom">
+                    <div class="box-2">
+                        <img src="kitchenappl.jpg" width="215px">
+                    </div>
+                    <div class="box-2">
+                        <img src="homeproduct.jpg" width="205px">
+                    </div>
+                    <div class="box-2">
+                        <img src="waterbottle.jpg" width="158px">
+                    </div>
+                    <div class="box-2">
+                        <img src="hanger.jpg" width="205px">
+                    </div>
+                    <div class="box-2">
+                        <img src="bed.jpg" width="175px">
+                    </div>
+                </div>
+            </div>
+             <div class="box2" style="margin-top: 20px;">
+                <div class="box2-top">
+                    <b>Best Sellers in computer and Accessories</b>
+                </div>
+                <div class="box2-bottom">
+                    <div class="box-2">
+                        <img src="computer.jpg" width="205px">
+                    </div>
+                    <div class="box-2">
+                        <img src="phoneholder.jpg" width="195px">
+                    </div>
+                    <div class="box-2">
+                        <img src="computer2.jpg" width="204px">
+                    </div>
+                    <div class="box-2">
+                        <img src="ipad.jpg" width="185px">
+                    </div>
+                    <div class="box-2">
+                        <img src="computer1.jpg" width="275px">
+                    </div>
+                </div>
+            </div>
+            <class="box1" style="margin-top: 20px;">
+                <div class="box1-1">
+                    <div class="boxtop">
+                        <b>  Level your PC here</b>
+                    </div>
+                    <div class="boxmid">
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="lapy.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">laptop</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="pc.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Pc</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="mobile.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Mobile</div>
+                        </div>
+                        <div class="box-mid">
+                            <div class="box-midt">
+                                <img src="tv.jpg" width="130px" height="80px">
+                            </div>
+                            <div class="box-midb">Tv</div>
+                        </div>
+                    </div>
+                    <div class="boxbottom">
+                        <a href="#">See more</a>
+                    </div>
+                </div>
+                <div class="box1" style="margin-top: 20px;">
+                    <div class="box1-1">
+                        <div class="boxtop">
+                            <b>Have more fun with family</b>
+                        </div>
+                        <div class="boxmid">
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="toy1.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">Toy</div>
+                            </div>
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="toy2.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">Indoor toy</div>
+                            </div>
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="toy3.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">outdoor toy</div>
+                            </div>
+                            <div class="box-mid">
+                                <div class="box-midt">
+                                    <img src="toy4.jpg" width="130px" height="80px">
+                                </div>
+                                <div class="box-midb">Leraning toy</div>
+                            </div>
+                        </div>
+                        <div class="boxbottom">
+                            <a href="#">See more</a>
+                        </div>
+                    </div>
+                    <div class="box1">
+                        <div class="box1-1">
+                            <div class="boxtop">
+                                <b>Most loved watches</b>
+                            </div>
+                            <div class="boxmid">
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="watch.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Men watch</div>
+                                </div>
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="watch1.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Women watch</div>
+                                </div>
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="watch1.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Women watch</div>
+                                </div>
+                                <div class="box-mid">
+                                    <div class="box-midt">
+                                        <img src="watch.jpg" width="130px" height="80px">
+                                    </div>
+                                    <div class="box-midb">Men watch</div>
+                                </div>
+                            </div>
+                            <div class="boxbottom">
+                                <a href="#">See all</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="box2" style="margin-top: 20px;">
+                <div class="box2-top">
+                    <b>Best sellers in book</b>
+                </div>
+                <div class="box2-bottom">
+                    <div class="box-2">
+                        <img src="bestbook.jpg" width="155px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="bestbook2.jpg" width="115px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="bestbook3.jpg" width="184px"height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="bestbook5.jpg" width="115px" height="150px">
+                    </div>
+                      <div class="box-2">
+                        <img src="bestbook2.jpg" width="115px" height="150px">
+                    </div>
+                </div>
+            </div>
+            <div class="box2" style="margin-top: 20px;">
+                <div class="box2-top">
+                    <b>Best seller Kitchen and Dining</b>
+                </div>
+                <div class="box2-bottom">
+                    <div class="box-2">
+                        <img src="kitchen2.jpg" width="215px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="kitchen.jpg" width="205px" height="160px">
+                    </div>
+                    <div class="box-2">
+                        <img src="kitchenspace.jpg" width="204px"height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="kitchendin.jpg" width="185px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="dining1.jpg" width="195px" height="150px">
+                    </div>
+                </div>
+            </div>
+           
+                <div class="box2" style="margin-top: 20px;">
+                <div class="box2-top">
+                    <b>New international customer purchased</b>
+                </div>
+                <div class="box2-bottom">
+                    <div class="box-2">
+                        <img src="internation1.jpg" width="205px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="internation2.jpg" width="205px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="internation3.jpg" width="194px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="internation4.jpg" width="195px" height="150px">
+                    </div>
+                    <div class="box-2">
+                        <img src="internation5.jpg" width="195px" height="150px">
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="box3" style="margin-top: 20px;">
+                <div class="signin">
+                    <h2>See personalized recommendations</h2>
+                    <button><a href="#" style="color: black; font-weight: bold;">Sign in</a></button>
+                    <br> New customer?
+                    <a href="#" style="text-decoration: underline; color: blu;">Start here</a>
+                </div>
+            </div>
+            <div class="box4">
+                <div class="foot1"><a href="#">Back to top</a></div>
+                <div class="foot2">
+                   <table>
+                    <tr>
+                        <th>Get to Know Us</th>
+                        <th>Make Money with Us</th>
+                        <th>Amazon Payment Products</th>
+                        <th>Let Us Help You</th>
+                    </tr>
+                    <tr>
+                        <td>Careers</td>
+                        <td>Sell  Products on Amazon</td>
+                        <td>Amazon Business Card</td>
+                        <td>Amazon and COVID-19</td>
+                    </tr>
+                    <tr>
+                        <td>Blog</td>
+                        <td>Sell on Amazon Business</td>
+                        <td>Sell  Products on Amazon</td>
+                        <td>Your Account</td>
+                    </tr>
+                    <tr>
+                        <td>About Amazon</td>
+                        <td>Sell apps on Amazon</td>
+                        <td>Reload Your Balance</td>
+                        <td>About Amazon</td>
+                    </tr>
+                    <tr>
+                        <td>Investor Relations</td>
+                        <td>Become an Affiliate</td>
+                        <td>Amazon Currency converter</td>
+                        <td>Your Orders</td>
+                    </tr>
+                    <tr>
+                        <td>Amazon Devices</td>
+                        <td>Advertise Your Products</td>
+                        <td></td>
+                        <td>Shipping Rate & Policies</td>
+                    </tr>
+                    <tr>
+                        <td>Amazon science</td>
+                        <td>Self-Publish with US</td>
+                        <td></td>
+                        <td>Return & Replacements</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>Host an Amazon Hub</td>
+                        <td></td>
+                        <td>Manage Your Content and Devices</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>See More make Money with Us</td>
+                        <td></td>
+                        <td>Help</td>
+                    </tr>
+                   </table>
+                   <hr>
+                 
+                    <select>
+                        <option value="En">English</option>
+                        <option value="En">Hindi</option>
+                    </select>
+                    <button>$ USD-U.S.Dollar</button>
+                    <button>United States</button>
+                     
+                </div>
+                <div class="foot3">
+                   <div class="f3">
+                    <div class="f">
+                        <b>Amazon Music</b><br>
+                        <span style="font-size: 15px;">Stream millions of song</span>
+                    </div>
+                    <div class="f">
+                        <b>Amazon Business</b><br>
+                        <span style="font-size: 15px;">Everything For Your Business</span>
+                    </div>
+                    <div class="f">
+                        <b>IMDbPro</b><br>
+                        <span style="font-size: 15px;">Get Info Entertainment Professionals Need</span>
+                    </div>
+                   </div>
+                   <div class="f3">
+                    <div class="f">
+                        <b>Amazon Ads</b><br>
+                        <span style="font-size: 15px;">Reach Customers wherever they spend their time</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>Kindle Direct Publish</b><br>
+                        <span style="font-size: 15px;">Indie Digital & Print Publish Made Easy</span>
+                    </div>
+                    <div class="f">
+                        <b>eero Wifi</b><br>
+                        <span style="font-size: 15px;">Stream 4k Video in every Room</span>
+                    </div>
+                   </div>
+                   <div class="f3">
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                   </div>
+                   <div class="f3">
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                   </div>
+                   <div class="f3">
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                   </div>
+                   <div class="f3">
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                   </div>
+                   <div class="f3">
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                    <div class="f">
+                        <b>AmazonGlobal</b><br>
+                        <span style="font-size: 15px;">Ship Orders Internationally</span>
+                    </div>
+                   </div>
+                </div>
+                <div class="foot4">
+                    Conditions Us &nbsp;&nbsp; Privacy Notice  Consumer Health Data Privacy DisClosure &nbsp;&nbsp; Your Ads Privacy Choices
+                    <br>
+                    &copy; 1996-2025, Amazon.com, Inc, or its affiliates
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

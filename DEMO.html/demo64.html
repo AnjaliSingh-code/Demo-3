@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        #outer{
+            height:700px;
+            width:900px;
+            animation-name: abc;
+            animation-duration: 7s;
+            background-color: beige;
+            animation-delay: 3s;
+            animation-iteration-count: 10;
+            animation-direction: alternate; 
+            animation: abc 20s infinite alternate;
+            background: linear-gradient(rgba(232,122,211,.3));
+            margin:100px auto;
+            text-align: center;
+            padding-top: 100px;
+            line-height:500 px;
+            font-weight: bold;
+            font-size:80px ;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+
+        }
+        @keyframes abc {
+            0%{
+background: linear-gradient(rgba(232,122,211,.3)),url("images/ab.jpg");
+
+background-size: cover;
+
+color:purple;
+            }
+            10%{
+background: linear-gradient(rgba(232,122,211,.3)),url("images/bb.jpg");
+
+background-size: cover;
+color:orange;
+border:5px solid yellowgreen;
+            }
+            20%{
+background: linear-gradient(rgba(232,122,211,.3)),url("images/abc.jpg");
+
+background-size: cover;
+color:yellow;
+border:5px solid red;
+            }
+            30%{
+background: linear-gradient(rgba(232,122,211,.3)),url("images/ab.jpg");
+
+background-size: cover;
+color:brown;
+border:2px solid purple;
+            }
+            40%{
+background: linear-gradient(rgba(232,122,211,.3)),url("images1/pexels-ebahir-32142070.jpg");
+
+background-size: cover;
+color:green;
+border:2px solid goldenrod;
+border-radius: 3px;
+            }
+            50%{
+background: linear-gradient(rgba(232,122,211,.3)),url("images/bb.jpg");
+
+background-size: cover;
+color:palevioletred;
+border:5px solid red;
+            }
+            60%{
+background: linear-gradient(rgba(232,122,211,.3)),url("images/ab.jpg");
+
+background-size: cover;
+color:yellowgreen;
+            }
+
+70%{
+    background: linear-gradient(rgba(232,122,211,.3)),url("images/abc.jpg");
+
+background-size: cover;
+color:rgb(36, 100, 126);
+}
+80%{
+    background: linear-gradient(rgba(232,122,211,.3)),url("images/happy.jpg");
+
+background-size: cover;
+color:blue;
+border:5px solid black;
+}
+90%{
+     background: linear-gradient(rgba(232,122,211,.3)),url("images/bb.jpg");
+
+background-size: cover;
+color:skyblue; 
+border:5px solid yellowgreen;
+}
+100%{
+      background: linear-gradient(rgba(232,122,211,.3)),url("images/dog.jpg");
+
+background-size: cover;
+color:paleturquoise; 
+border:5px solid brown;
+}
+        }
+    </style>
+</head>
+<body>
+    <div id="outer"> Anjali</div>
+</body>
+</html>

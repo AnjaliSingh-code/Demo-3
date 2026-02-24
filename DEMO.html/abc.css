@@ -1,0 +1,14 @@
+p {
+    color:aquamarine;
+    background-color: black;
+    text-align: center;
+    font-size:40px;
+    letter-spacing:3px ;
+   
+}
+h1{
+    text-align: center;
+    background-color:antiquewhite;
+     color:aquamarine;
+     border: 5px groove black;
+}

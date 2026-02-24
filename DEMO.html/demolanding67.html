@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <style>
+    *      /*   universal selector  -----it selects all tag of this webpage */
+    {
+font-family:Arial, Helvetica, sans-serif;
+
+    }
+:root{
+    --docolor:#ff4040;
+    --locolor:#ffb84dca;
+}
+.bg-mycolor{
+    background: linear-gradient (45deg,var(--docolor), var(--locolor));
+}
+.text-mycolor{
+    color:var(--locolor);
+}
+#outer{
+    min-height: 1000px;
+    width:1200px;
+    border:1px solid black;
+    margin:0px auto;
+
+}
+
+#top1{
+    height:40px;
+    width:1200px;
+    background:rgba(0,0,0,.7);
+    padding:0px 150px;
+    box-sizing: border-box;
+    color:white;
+    line-height:40px ;
+
+}
+.x{
+    width:300px;
+    height:40px;
+    float:left;
+    font-weight: bold;
+    font-size: 12px;
+
+}
+.text-center
+{
+text-align: center;
+}
+.text-left{
+    text-align: left;
+}
+.text-right{
+    text-align: right;
+}
+.text-justify{
+    text-align:justify;
+}
+
+#top2{
+
+    height:80px;
+    width:1200px;
+    background: rgba(128, 128, 128, 0.215);
+    padding:0px 150px;
+    box-sizing: border-box;
+   
+
+}
+.a1{
+    height:80px;
+     float:left;
+line-height: 80px;
+font-size: 30px;
+
+     width:300px;
+
+
+}
+.a2{
+    height:80px;
+     float:left;
+
+box-sizing: border-box;
+padding-top:25px ;
+ width:200px;
+
+
+}
+#slider{
+    min-height: 450px;
+    width:1200px;
+    background: linear-gradient(rgba(255,255,255,.2)) ,url("sceene.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    padding:0px 150px;
+    box-sizing: border-box;
+    animation-name: abc;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+
+   
+
+}
+
+#slider:hover{
+    animation-play-state: paused;
+}
+#left{
+    height:410px;
+    width:400px;
+    float:left;
+    background-color:rgba(0,0,0,.2);
+    backdrop-filter: blur(3px);
+    margin:20px 0px;
+    padding:50px;
+    box-sizing: border-box;
+    animation-duration: 1s;
+    animation:bx-shadow  3s ease  infinite alternate;
+    /*
+animation-name: bx-shadow;
+animation-duration: 3s;
+animation-iteration-count: infinite;
+animation-direction: alternate;*/
+
+}
+  #right{
+      height:450px;
+    width:500px;
+    float:left;
+   
+     backdrop-filter: blur(4px);
+    padding-top:160px;
+    box-sizing: border-box;
+    color:black;
+    padding-left:30px ;
+    padding-right: 30px;
+
+}
+
+.t{
+    height:40px;
+    width:100%;
+    margin-bottom:20px;
+    border:none;
+    background: transparent;
+    border-bottom:2px solid rgba(255, 166, 0, 0.959);
+    color:white;
+}
+::placeholder{
+    color:var(--do_color);
+}
+.ta{
+    height:70px;
+    width:100%;
+    margin-bottom:15px;
+    border:none; 
+    resize:none;
+    background: transparent;
+    color:rgba(255, 68, 0, 0.936);
+}
+input:focus{
+    outline: none;
+}
+.ta:focus{
+    outline:none;
+    
+}
+.btn{
+height:50px;
+width:100%;
+border:none;
+color:black;
+
+
+}
+#services{
+
+   min-height:330px;
+    width:1200px;
+    padding:0px 150px;
+    box-sizing: border-box;
+}
+.s{
+     height:280px;
+    width:280px;
+    float:left;
+    background: white;
+   
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 0px 0px 25px rgba(0,0,0,.4) ;
+   
+    box-sizing: border-box;
+    padding:50px;
+    text-align: justify;
+    
+}
+nav{
+    height:45px;
+    width:1200px;
+    border:1px solid transparent;
+    box-sizing: border-box;
+    background: rgba(0,0,0,.7);
+    padding-left: 75px;
+    box-sizing: border-box;
+  /*  position: fixed; */
+  
+}
+
+nav ul{
+    list-style: none;
+    
+}
+nav ul li:hover{
+    background: rgba(0,0,0,.7);
+    transition:all 1s;
+}
+nav ul li{
+    height:40px;
+    width:110px;
+    text-align: center;
+   float:left;
+   line-height: 40px;
+   border:1px solid black;
+   background: rgba(128, 128, 128, 0.653);
+ transition:all  1s;
+   transform: translateY(-14px);
+
+   color:white;
+}
+
+@keyframes bx-shadow{
+    0%{
+        box-shadow:0px  0px 1px 1px rgba(255,255,255,.1);
+    }
+    100%{
+        box-shadow:0px 0px  1px 1px rgba(255,255,255,.8) , 
+        0px 0px  1px 10px rgba(255,255,255,.6),
+         0px 0px  1px 15px rgba(255,255,255,.4),
+         0px 0px  20px 15px rgba(255,255,255,.5) inset;
+    }
+}
+@keyframes abc{
+    0%{
+         background: linear-gradient(rgba(255, 55, 208, 0.212)) ,url("sceene.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    }
+    50%{
+         background: linear-gradient(rgba(0,0,0,.2)) ,url("tower.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    }
+    100%{
+         background: linear-gradient(rgba(0,0,0,.2)) ,url("table.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    }
+}
+#intro{
+    background: rgba(0,0,0,.05);
+    width:1200px;
+    min-height: 450px;
+    padding:15px 150px;
+    box-sizing: border-box;
+    column-count: 3;
+    column-gap: 20px;
+    column-rule: 2px solid grey;
+   
+
+}
+#Product, #Contactus{
+    min-height: 500px;
+    width:1200px;
+padding:15px 100px;
+box-sizing: border-box;
+
+}
+#Gallery{
+    min-height: 600px;
+    width:1200px;
+   
+
+}
+#gall{
+     min-height: 490px;
+    width:1200px;
+    background-color: white;
+    margin-top: 10px;
+}
+.gallrow{
+     min-height: 230px;
+    width:1180px;
+    margin:10px 10px;
+    margin-bottom:10px;
+   
+    box-sizing: border-box  ;
+    
+}
+.gallcol{
+      min-height: 230px;
+    width:391px;
+    float:left;
+    margin-right:1px;
+    box-sizing: border-box;
+    background: rgba(128, 128, 128, 0.155);
+   
+   
+}
+.gallcol:hover{
+    box-shadow: 0px 1px 17px 2px rgba(128, 128, 128, 0.411) ;
+}
+.gallimg{
+    width:300px;
+    height:150px;
+    margin-left:45px;   
+    margin-top:5px; 
+    
+   
+}
+#gall .gallcol img{
+    background-size: cover;
+    width:300px;
+    height:150px;
+
+}
+
+#Login{
+    min-height: 500px;
+    width:1200px;
+    background: var(--lcolor);
+    padding:15px 150px;
+    box-sizing: border-box;
+}
+.row{
+     height: 250px;
+    width:900px;
+    
+   
+}
+.col{
+       height: 220px;
+    width:270px;
+    background: whitesmoke;
+    margin:15px;
+    padding:30px;
+    box-sizing: border-box;
+    box-shadow: 0px 0px 25px rgba(0,0,0,.05);
+    border-radius: 5px;
+}
+#product1{
+    height:400px;
+   width:1200px;
+
+   
+}
+#product{
+    height:400px;
+    width:200px;
+    float:left;
+    background: rgba(0,0,0,0.05);
+    margin:0px 5px;
+     box-shadow: 0px 2px 35px rgba(0,0,0,.2) ;
+     border-radius: 5px;
+
+}
+.product2{
+    height:400px;
+    width:150px;
+    float:left;
+    background: rgba(0,0,0,0.05);
+    margin:0px 70px;
+     box-shadow: 0px 2px 35px rgba(0,0,0,.2) ;
+     border-radius: 5px;
+    
+}
+
+.pt{
+height:200px;
+width:270px;
+padding:18px;
+box-sizing: border-box;
+}
+.pb{
+height:280px;
+width:270px;
+padding:18px;
+box-sizing: border-box;
+text-align: justify;
+}
+   
+.pt img{
+    height:100%;
+    width:100%;
+
+}
+
+.pt image :hover{
+    filter: grayscale(100%);
+    transition:all .5s;
+     box-shadow: 0px 2px 25px 3px grey ;
+     translate: scaleX(1px);
+}
+.col img{
+    height:100%;
+    width:100%;
+float:left;
+}
+@media screen and (min-width: 500px){
+
+}
+.ribbon{
+    height:40px;
+    width:200px;
+    text-align: center;
+    line-height: 40px;
+    font-weight: bold;
+background-color: rgba(255, 166, 0, 0.932);
+position: fixed;
+top:30px;
+color:white;
+transform:rotate(45deg);
+right:-50px;
+box-shadow: 0px 0px 5px 4px rgba(128, 128, 128, 0.626);
+}
+   </style>
+</head>
+<body>
+    <div id="outer">
+         <div class="ribbon">Enquiry</div>
+<div id="top1">
+            <div class="x">An 1901:2015 ISO Certified</div>
+            <div class="x text-center">
+                <a href="#"  style="padding: 5px 15px ; background: orange;
+                text-decoration: none;  border-radius: 15px; 
+              color: white;">
+                    Click to Check Placement Records</a>
+            </div>
+            <div class="x text-right">
+                <a href="#" style="text-decoration: none; color: white;"> Click to Purchage Online Course</a>
+            </div>
+        </div>
+<div id="top2">
+    <div class="a1">Code <b class="text-mycolor">Helper</b></div>
+    <div class="a2"> <b> Call Us</b> <br> +91-9260933088</div>
+    <div class="a2"><b>Mail US</b> <br> anjali@gmail.com</div>
+    <div class="a2" >
+        <a href="#" class="bg-mycolor  " style="padding:5px 15px ;text-decoration: none  ; background: orange; color:black; border-radius: 50px;"><b>Contact Us</b> </a>
+    </div>
+</div>
+<nav>   
+    <ul>
+
+        <a href="#"><li>Home</li></a>
+        <a href="#"><li>Services</li></a>
+        <a href="#"><li>Products</li></a>
+        <a href="#"><li>About Us</li></a>
+        <a href="#"><li>Register</li></a>
+        <a href="#"><li>Gallery</li></a>
+        <a href="#"><li>Contact Us</li></a>
+        <a href="#"><li>Log in</li></a>
+    </ul>
+
+</nav>
+<div id="slider">
+    <div id="left">
+        <input class="t" type="text" placeholder="Name"/><br>
+        <input class="t" type="text" placeholder="Email"/><br>
+        <input class="t" type="text" placeholder="Mobile"/><br>
+        <textarea class="ta" placeholder="Message" > Message</textarea> <br>
+        <input  class="btn"  bg-mycolor type="submit" value="Save"/><br>
+    </div>
+    <div id="right">
+        <div class="text-center" style="font-size: 35px;"><b>Welcome to Code Helper</b></div>
+        <div class="text-justify">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ullam ducimus 
+            sed a  adipisicing elit. Ullam ducimus </div>
+             <center>
+                <br><br> 
+                 <a href="#" class="bg-mycolor  " style="padding:5px 15px ;text-decoration: none  ; background-color:orange; color:white; border-radius: 50px;">Get in Touch</a>
+             </center>
+              
+        </div> 
+    </div>
+    <div id="services">
+        <div class="s"><b>Heading 1</b><br>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non, quieos dolo labore! 
+         dolor, sit amet consectetur adipisicing elit. Non, quieos dolo 
+        </div>
+        <div class="s"><b>Heading 1</b> <br>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non, quieos dolo labore! 
+         dolor, sit amet consectetur adipisicing elit. Non, quieos dolo </div>
+        <div class="s"><b>Heading 1</b> <br>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Non, quieos dolo labore! 
+         dolor, sit amet consectetur adipisicing elit. Non, quieos dolo </div>
+    </div>
+    <div id="Intro" class="text-justify">
+        <br>
+  <div class="text-center" style="font-size:30px;">About 
+            <b class="text-mycolor">Us</b>
+            <hr style="width:200px;">
+        </div>
+     
+     <br>
+<p style="margin-left:15px;margin-right:15px;column-span: all;column-count: 3; text-align: justify;" >
+     Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iste aperiam minima maxime architecto. Aut ipsam dolores sint suscipit, ut exercitationem veritatis asperiores consequuntur iure quos eveniet, quibusdam amet tempore tempora?
+     Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ex id eos illo facere delectus, iure laudantium placeat dolorum iste. Commodi, quam eos quos quia repellendus deleniti aspernatur asperiores iusto maiores.
+     Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi sit sunt autem dolores eum cupiditate, quas aliquid consequuntur commodi ducimus sapiente inventore sint minima molestias! Corporis quos nostrum totam voluptate?
+     Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum soluta quas doloribus, quidem maxime commodi illum unde perferendis distinctio debitis iste repellendus earum placeat doloremque rerum sapiente possimus quod. Corporis?
+     Lorem ipsum dolor, sit amet consectetur adipisicing elit. Similique aperiam inventore accusamus assumenda doloremque obcaecati maxime, animi iusto nam magnam quisquam eius eaque deleniti. Quibusdam beatae quaerat similique autem maxime!
+     Lorem ipsum dolor sit amet consectetur, adipisicing elit. Neque voluptate minima, laboriosam omnis rerum provident. Deserunt vel necessitatibus enim ad minus, ducimus iure quia unde optio dolorum nesciunt quod fuga?
+     Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod ex quos mollitia accusantium repellendus aliquid similique eligendi incidunt animi, nisi cupiditate? Dicta, autem. Eveniet facere reiciendis ad beatae dolor at?
+</p>
+    </div>
+    
+    <div id="Product">
+        <br>
+        <div class="text-center" style="font-size:30px;">Our 
+            <b class="text-mycolor">Product</b>
+            <hr style="width:200px;">
+        </div>
+        <div id="product1">
+            <div class="product2">
+                
+                <div class="pt">
+<img src="tower.jpg " />
+</div>
+
+
+                <div class="pb">
+                   <b>Product1 </b> <br>
+                   Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab enim quia illum itaque reprehenderit exercitationem, aliquam necessitatibus placeat sequi possimus<br>
+                     <br> <br>
+                    <a href="#" class ="bg-mycolor" style="padding:0px 10px; text-decoration: none; color:black;border-radius: 50px; background: powderblue;">Buy Now</a>
+                    
+                </div>
+                </div>
+                <div class="product2">
+                <div class="pt">
+                    <img src="tower.jpg " />
+                </div>
+                <div class="pb">
+                    <b>Product1</b> <br>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab enim quia illum itaque reprehenderit exercitationem, aliquam necessitatibus placeat sequi possimus<br>
+                    <br> <br>
+                    <a href="#" class ="bg-mycolor" style="padding:0px 10px; text-decoration: none; color:black;border-radius: 50px; background:powderblue;">Buy Now</a>
+                </div>
+                </div> 
+                <div class="product2">
+                <div class="pt">
+                    <img src="tower.jpg " />
+                </div>
+                <div class="pb">
+                    <b>Product1</b> <br>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab enim quia illum itaque reprehenderit exercitationem, aliquam necessitatibus placeat sequi possimus<br>
+                    <br> <br>
+                    <a href="#" class ="bg-mycolor" style="padding:0px 10px; text-decoration: none; color:black;border-radius: 50px; background:powderblue;">Buy Now</a>
+                </div>
+                </div> 
+            </div>
+            </div>
+
+            <div id="Gallery">
+                    <br>
+        <div class="text-center" style="font-size:30px;">
+            <b class="text-mycolor">Gallery</b>
+            <hr style="width:200px;">
+        </div>
+
+<div id="gall">
+    <div class="gallrow">
+        <div class="gallcol">
+            <div class="gallimg">
+                <img src="sunflwr.jpg" />
+            </div>
+            <p style="text-align: center;">This is stocks images</p>
+        </div>
+        <div class="gallcol">
+            <div class="gallimg">
+                <img src="scene.jpg" />
+            </div>
+            <p style="text-align: center;">This is stocks images</p>
+        </div>
+        <div class="gallcol">
+            <div class="gallimg">
+                <img src="flower.jpg" />
+            </div>
+            <p style="text-align: center;">This is stocks images</p>
+        </div>
+    </div>
+    <div class="gallrow">
+        <div class="gallcol">
+            <div class="gallimg">
+                <img src="essential.jpg"/>
+            </div>
+            <p style="text-align: center;">This is stocks images</p>
+        </div>
+        <div class="gallcol">
+            <div class="gallimg">
+                <img src="stockimg.jpg" />
+            </div>
+            <p style="text-align: center;">This is stocks images</p>
+        </div>
+        <div class="gallcol">
+            <div class="gallimg">
+                <img src="stockimg3.jpg " />
+            </div>
+            <p style="text-align: center;">This is stocks images</p>
+        </div> 
+    </div>
+</div>
+            </div>
+          <div id="ContactUs"></div>
+    <div id="Login"></div>
+    <div id="ufooter"></div>
+    <div id="bfooter"></div>
+        </div>
+    
+       
+
+  
+   
+
+    
+
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family:Arial, Helvetica, sans-serif
+        }
+        body{
+            background: rgba(0,0,0,.7);
+        }
+        :root{
+            --color1:red;
+            --color2:orange;
+        }
+       .bg-mycolor{
+            background:linear-gradient(60deg,var(--color1),var(--color2));
+        }
+        #outer{
+            min-height:400px;
+            width:1000px;
+         
+            margin:80px auto;
+            position:relative;
+        }
+        #top{
+            height:100px;
+            width:1000px;
+            background:yellowgreen;
+            text-align: center;
+            line-height: 100px;
+            font-size: 70px;
+            background:repeating-conic-gradient(var(--color1) 30deg,var(--color2) 40deg);
+            background-clip: text;
+            -webkit-text-fill-color: transparent ;
+        }
+
+         #bottom{
+            height:500px;
+            width:1000px;
+            background:green;
+        }
+        .b{
+            height:500px;
+            width:500px;
+            float: left;
+           background-color:lightgray;
+           padding: 55px;
+           box-sizing: border-box;
+        }
+.x{
+    background: linear-gradient(rgba(0,0,0,.4)),url("scene.jpg");
+    background-size:100% 100%;
+    background-attachment: fixed;
+  
+}
+
+.txt{
+    width:100%;
+    height:50px;
+    border: none;
+    background: rgba(255,255,255,.5);
+    margin-bottom: 15px;
+    border-radius: 5px;
+    padding-left: 15px;
+    box-sizing: border-box;
+}
+.txta{
+    width:100%;
+    height:90px;
+    border: none;
+    background: rgba(255,255,255,.5);
+    margin-bottom: 15px;
+    border-radius: 5px;
+     padding-left: 15px;
+    box-sizing: border-box;
+}
+.btn{
+    height: 55px;
+    width:100%;
+    border: none;
+    border-radius: 5px;
+    
+}
+:focus{
+    outline:2px solid red;
+    
+}
+.b1{
+    height:390px;
+    width:390px;
+    background:rgba(255, 255, 255, 0.253);
+    backdrop-filter: blur(1px);
+    padding: 60px;
+    box-sizing: border-box;
+    font-size:20px;
+    line-height: 40px;
+}
+.animate{
+    height:50px;
+    width:50px;
+    background:rgba(0,0,0,.05);
+    box-shadow: 2px 2px 2px rgba(244,255,12,.5) inset,-2px -2px 2px rgba(144,15,123,.5) inset;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 5px;
+    font-weight: bold;
+    position:absolute;
+    top:-50px;
+    animation-name: abc;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+
+
+}
+@keyframes abc{
+    0%{
+        
+        top:-50px;
+        left:0%;
+        transform: rotate(0deg);
+    }
+
+      25%{
+      
+        top:-50px;
+        left: 100%;
+        transform: rotate(-360deg);
+
+    }
+      50%{
+      
+        top:100%;
+        left: 100%;
+        transform: rotate(360deg);
+
+    }
+
+      75%{
+      
+        top:100%;
+        left:-50px;
+        transform: rotate(360deg);
+
+    }
+
+        100%{
+      
+        top:-50;
+        left:-50px;
+        transform: rotate(360deg);
+
+    }
+}
+    </style>
+</head>
+<body >
+<div id="outer">
+    
+    <div id="top">
+        Welcome to <b>code helper</b> 
+    </div>
+    <div id="bottom">
+
+        <div class="b x">
+            <div class="b1">
+                <b>Call Us</b><br>
+                123446678,65468353687<br>
+                <b>Mail us</b><br>
+                s@gmail.com<br>
+                <b>Address</b><br>
+                plot no 44 chandni chauk verma house
+            </div>
+        </div>
+        <div class="b">
+            <input type="text" class="txt" placeholder="Name"><br>
+            <input type="email" class="txt" placeholder="Email"><br>
+            <input type="number" class="txt" placeholder="number"><br>
+       <textarea class="txta" placeholder="Message"></textarea><br>
+       <button class="btn bg-mycolor">Save</button>
+        </div>
+    </div>
+    <div class="animate">TP</div>
+</div>
+
+
+</body>
+</html>

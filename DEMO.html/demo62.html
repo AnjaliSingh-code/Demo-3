@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+div{
+    height:70px;
+    width:150px;
+    font-size: 30px;
+    text-align: center;
+    line-height: 50px;
+    position: absolute;
+    animation-name: abc;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+
+}
+.a1{
+    background-color: blueviolet;
+    top:50px;
+    animation: abc 5s linear infinite ;
+
+}
+.a2{
+    background-color: burlywood;
+     top:100px;
+     animation: abc 5s ease infinite ;
+
+
+}
+.a3{
+    background-color: indianred;
+     top:150px;
+      animation: abc 2s ease-in infinite ;
+
+}
+.a4{
+    background-color: plum;
+     top:200px;
+      animation: abc 2s ease ease-out infinite ;
+
+}
+.a5{
+    background-color: yellowgreen;
+     top:250px;
+      animation: abc 2s ease-in-out infinite ;
+
+}
+.a6{
+    background-color: orange;
+     top:300px;
+
+      animation: abc 2s steps(5) infinite ;
+}
+
+@keyframes abc {
+    from{
+        left:0px;
+
+    }
+    to{
+        left:1000px;
+    }
+
+  
+    
+}
+    </style>
+</head>
+<body>
+    <div class="a1">Linear</div>
+    <div class="a2"> Ease</div>
+    <div class="a3"> Ease-In</div>
+    <div class="a4">Esae-Out</div>
+    <div class="a5">Ease-In-Out</div>
+    <div class="a6">Steps</div>
+</body>
+</html>

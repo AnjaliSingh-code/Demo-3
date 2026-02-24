@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family:Arial, Helvetica, sans-serif ;
+        }
+        :root{
+            --color1:#002248;
+            --color2:rgba(255, 166, 0, 0.527);
+        }
+        .btn{
+            border-radius:50px ;
+            background: var(--color2);
+            width:120px !important;
+
+        }
+        body{
+            margin:0px;
+            padding: 0px;
+        }
+#outer{
+    min-height: 1000px;
+    width:1200px;
+    border: 1px solid black;
+    margin: 0px auto;
+}
+#top{
+    min-height:500px;
+    width:1200px;
+    background: linear-gradient(rgba(0,0,0,.3)),url("sceene.jpg");
+    background-size: cover;
+    padding:10px 150px;
+    box-sizing: border-box;
+    background-attachment: fixed;
+}
+
+#top1{
+    width:900px;
+    min-height: 480px;
+   
+}
+#header{
+    height:50px;
+    width:900px;
+    /*
+    background: rgba(255,255,255,.1);
+    */
+   
+}
+#logo{
+    height:50px;
+    width:300px;
+    float:left;
+   
+    font-size: 30px;
+    color:white;
+    line-height: 50px;
+}
+#menu{
+    height:50px;
+    width:600px;
+    float: left;
+    padding-left: 40px;
+     box-sizing: border-box;
+    
+}
+ #menu ul{
+    list-style: none;
+     transform: translate(100px -10px);
+  
+    
+}
+
+#menu ul li{
+    height:30px;
+    width:80px;
+   color:white;
+   
+    text-align: center;
+    line-height: 30px;
+    display:inline-block;
+      transform: translateY(-10px);
+   
+
+}
+
+#box{
+    height:250px;
+    width:400px;
+    padding-top:150px;
+
+ 
+  
+}
+#services{
+    min-height:800px;
+    width:1200px;
+    padding:0px 150px;
+    box-sizing: border-box;
+}
+.ser{
+    height:400px;
+    width:900px;
+   margin-bottom:50px;
+   
+}
+
+.ser1{
+    height:400px;
+    width:260px;
+   
+    float:left;
+    
+ 
+  margin-left:40px;
+  
+}
+
+.ser1top{
+    height:250px;
+    width:260px;
+   
+    border-radius:5px;
+   
+
+}
+.ser1bottom{
+    height:150px;
+    width:260px;
+   
+    transform: translateY(-18px);
+   
+}
+
+img{
+    height:250px;
+    width:260px;
+    border-radius: 5px;
+    background-size: cover;
+}
+.n{
+    margin-left:80px;
+    height:30px;
+    border-radius: 20px;
+    width:120px;
+    border:1px solid black;
+    margin-bottom:30px;
+    display:inline-block;
+   
+}
+
+::placeholder{
+    font-size: 20px;
+    text-align: center;
+    color:black;
+}
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div id="top">
+<div id="top1">
+    <div id="header">
+        <div id="logo">
+            Tech<b>Hub</b>
+        </div>
+        <div id="menu">
+            <ul>
+                <a hrf=""><li>Home</li></a>
+                <a hrf=""><li>About Us</li></a>
+                <a hrf=""><li>Register</li></a>
+                <a hrf=""><li>Login</li></a>
+                <a hrf=""><li class="btn">Contact Us </li></a>
+            </ul>
+        </div>
+        <div id="box">
+<div style="font-size:28px; font-weight: bold;  color:white;"><span style="background:purple;">Book an Exclusive</span></div>
+<b style="color:white;">Hurry up! and Book Now</b>
+<p style="color:white;">Lorem minima dignissimos aliquam culpa earum aut suscipit voluptatibus consect
+     eum reprehenderit mollitia accusantium repellat.</p>
+     <a href="#" style="background:var(--color2);height:28px; width:120px; line-height:28px; display: block; text-align: center; color:white; border-radius: 10px; text-decoration: none;"
+     >Book Now</a>
+        </div>
+    </div>
+</div>
+        </div>
+        <div id="services">
+<h1 style="text-align: center;">Most famous places</h1>
+<p style="text-align: center; margin-top:-20px;">The famous world travel</p>
+<h4></h4>
+<div class="ser">
+    <div class="ser1">
+        <div class="ser1top">
+            <img src="tower.jpg">
+        </div>
+        <div class="ser1bottom">
+            <h2 style="text-align: center; padding-top:10px;">London</h2>
+            <p style="text-align: justify; margin-top:-10px; margin-left:15px; margin-right:15px;"> Lorem ipsum, dolor sit  Aliquam! Lorem ipsum, dolor sit  Aliquam!  </p>
+            <input typ2="text" placeholder="Register" class="n"></input>
+        </div>
+    </div>
+    <div class="ser1">
+         <div class="ser1top">
+            <img src="scene.jpg">
+        </div>
+        <div class="ser1bottom">
+            <h2 style="text-align: center; padding-top:10px;">Canada</h2>
+              <p style="text-align: justify; margin-top:-10px; margin-left:15px; margin-right:15px;"> Lorem ipsum, dolor sit  Aliquam! Lorem ipsum, dolor sit  Aliquam!</p>
+            <input type="text" placeholder="Register" class="n"></input>
+        </div>
+    </div>
+    <div class="ser1">
+         <div class="ser1top">
+            <img src="table.jpg">
+        </div>
+        <div class="ser1bottom">
+            <h2 style="text-align: center; padding-top:10px;">Japan</h2>
+             <p style="text-align: justify; margin-top:-10px; margin-left:15px; margin-right:15px;"> Lorem ipsum, dolor sit  Aliquam! Lorem ipsum, dolor sit  Aliquam!</p>
+            <input type="text" placeholder="Register" class="n"></input>
+        </div>
+    </div>
+</div>
+<div class="ser">
+      <div class="ser1">
+         <div class="ser1top">
+            <img src="scene.jpg">
+        </div>
+        <div class="ser1bottom">
+            <h2 style="text-align: center; padding-top:10px;">France</h2>
+            <p style="text-align: justify; margin-top:-10px; margin-left:15px; margin-right:15px;"> Lorem ipsum, dolor sit  Aliquam! Lorem ipsum, dolor sit  Aliquam!</p>
+            <input type="text" placeholder="Register" class="n"></input>
+        </div>
+      </div>
+    <div class="ser1">
+         <div class="ser1top">
+            <img src="wall.jpg">
+        </div>
+        <div class="ser1bottom">
+            <h2 style="text-align: center; padding-top:10px;">Taiwan</h2>
+             <p style="text-align: justify; margin-top:-10px; margin-left:15px; margin-right:15px;"> Lorem ipsum, dolor sit  Aliquam! Lorem ipsum, dolor sit  Aliquam!</p>
+            <input type="text" placeholder="Register" class="n"></input>
+        </div>
+    </div>
+    <div class="ser1">
+         <div class="ser1top">
+            <img src="stockimg3.jpg">
+        </div>
+        <div class="ser1bottom">
+            <h2 style="text-align: center; padding-top:10px;">London</h2>
+             <p style="text-align: justify; margin-top:-10px; margin-left:20px; margin-right:px;"> Lorem ipsum, dolor sit  Aliquam! Lorem ipsum, dolor sit  Aliquam!</p>
+            <input type="text" placeholder="Register" class="n"></input>
+        </div>
+    </div>
+</div>
+        </div>
+        <div id="footer"></div>
+    </div>
+</body>
+</html>
+

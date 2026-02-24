@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *
+        {
+            margin: 0px;
+            padding: 0px;
+        }
+        #outer
+        {
+            min-height: 900px;
+            width: 1200px;
+          margin: 50px auto;
+        }
+        #top1
+        {
+            height: 40px;
+            width: 1200px;
+            background-color: rgb(4, 4, 48);
+            padding-left: 150px;
+            padding-right: 150px;
+            box-sizing: border-box;
+        }
+        .left
+        {
+         height: 40px;
+         width: 450px;
+         background-color:rgb(4, 4, 48) ;
+         float: left;
+        }
+        #btn
+        {
+            height: 40px;
+            background-color: yellow; 
+            color: black;
+            font-weight: bold;
+           float: right;
+           border: none;
+        }
+        .a
+        {
+            height: 40px;
+            width: 150px;
+            float: left;
+            color: white;
+            padding-left: 20px;
+            box-sizing: border-box;
+            line-height: 40px;
+        }
+        #top2
+        {
+            width: 1200px;
+            height: 60px;
+            background-color: white;
+            padding-left: 150px;
+            padding-right: 150px;
+            box-sizing: border-box;
+        }
+        .logo
+        {
+            height: 60px;
+            width: 300px;
+            float: left;
+            font-weight: bold;
+            line-height: 50px;
+            font-size: 30px;
+           
+            padding-left: 15px;
+            box-sizing: border-box;
+        }
+        .menu
+        {
+            height: 60px;
+            width: 300px;
+        float: left;
+          
+        }
+         .menu ul li
+         {
+           float: left;
+           line-height: 30px;
+        }
+        li{
+            list-style: none;
+            margin: 10px;
+            color: black;
+        }
+        .t
+        {
+            height: 50px;
+            padding-left: 10px;
+            width: 300px;
+            margin-top: 5px;
+            border-radius: 5px;
+        }
+        #slide
+        {
+            height: 400px;
+            width: 1200px;
+        background:linear-gradient(rgba(0,0,0,0.6)), url("sceene.jpg");
+        background-repeat: no-repeat;
+        background-size: cover;
+       padding-left: 200px;
+       padding-right: 200px;
+       box-sizing: border-box;
+        }
+        #content
+        {
+            height: 400px;
+            width: 800px;
+          font-family: Arial, Helvetica, sans-serif;
+            padding-top: 150px;
+            box-sizing: border-box;
+            text-align: center;
+            color: white;
+            word-spacing: 5px;
+            
+        }
+         #content a{
+            display: inline-block;
+            height: 30px;
+            width: 100px;
+            background-color: rgb(255, 230, 0);
+            line-height: 30px;
+            text-decoration: none;
+            margin-top: 15px;
+            color: black;
+        }
+        #carea
+        {
+            height: 500px;
+            width: 1200px;
+            padding-left: 200px;
+            padding-right: 200px;
+            box-sizing: border-box;
+        }
+        .card
+        {
+            width: 246px;
+            height: 280px;
+            background-color: white;
+            float: left;
+            margin: 10px;
+            transform: translateY(-60px);
+            box-shadow: 2px 2px 5px gray;
+        }
+        .top
+        {
+            height: 100px;
+            width: 246px;
+          padding-left: 100px;
+          padding-top: 30px;
+          box-sizing: border-box;
+
+        }
+        .bottom
+        {
+            height: 230px;
+            width: 246px;
+            padding-left: 20px;
+            padding-right: 20px;
+            box-sizing: border-box;
+            
+        }
+        h3
+        {
+            text-align: center;
+        }
+        p
+        {
+            font-size: 10px;
+            text-align: center;
+            padding-top: 20px;
+        }
+        .btn
+        {
+            color: black;
+            height: 25px;
+            width: 100px;
+            margin-top: 20px;
+           margin-left: 50px;
+           border: none;
+           background-color:  orange;
+           font-weight: bold;
+        }
+       .m{
+        padding-top: 10px;
+
+       }
+    </style>
+</head>
+<body>
+    <div id="outer">
+        <div id="top1">
+         <div class="left">
+            <div class="a"> +142 5897555</div>
+            <div class="a">info@example.com</div>
+         </div>
+         <div class="left">
+            <button id="btn">Apply Now</button>
+         </div>
+          
+        </div>
+        <div id="top2">
+          <div class="logo">Mastery</div>
+          <div class="menu">
+            <ul>
+                <a href="#"><li>Home</li></a>
+                <a href="#"><li>About</li></a>
+                <a href="#"><li>Page</li></a>
+                <a href="#"><li>Contact</li></a>
+            </ul>
+          </div>
+          <div class="search">
+            <input type="search" class="t" placeholder="search here"/>
+          </div>
+        </div>
+        <div id="slide">
+            <div id="content">
+                <h1>Better Education For A <br> Better World</h1>
+               <a href="#">Read More</a>
+            </div>
+        </div>
+        <div id="carea">
+          <div class="card">
+            <div class="top">
+                <img src="desktop.jpg" height="50px" width="50px">
+            </div>
+            <div class="bottom">
+                <h3 >Learn Courses Online</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto praesentium non molestias provident cupiditate unde tempore, doloremque magni maxime tenetur nesciunt temporibus cumque nobis error molestiae culpa veritatis quae fuga lorem ipsum dolor.</p>
+                 <button class="btn">Read More</button>
+            </div>
+          </div>
+          <div class="card">
+             <div class="top">
+                  <img src="user.jpg" height="50px" width="50px">
+             </div>
+            <div class="bottom">
+                <h3>Highly Qualified teachers</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo itaque earum, est quidem expedita nobis repellat iusto ea quisquam laudantium perferendis magni quibusdam? Accusamus, repellendus. Debitis, placeat accusamus. Laudantium, excepturi.</p>
+                 <button class="btn">Read More</button>
+            </div>
+          </div>
+          <div class="card">
+             <div class="top">
+                  <img src="book.jpg" height="50px" width="50px">
+             </div>
+            <div class="bottom">
+                <h3>Book Library and Stores</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam voluptatem consequatur consequuntur officiis alias nisi tempora repudiandae necessitatibus iure, officia sed accusantium culpa veniam facere numquam, dignissimos, consectetur perferendis aperiam!</p>
+                <button class="btn">Read More</button>
+            </div>
+          </div>
+          <div style="position:fixed; height:30px; width:100px;text-align: center; background: purple; color:white;transform: translateY(-50%); top:50%; right:0; padding:10px;writing-mode:horizontal-tb; border-radius: 5px 0 0 5px;;">Read More</div>
+        </div>
+    </div>
+
+</body>
+</html>
